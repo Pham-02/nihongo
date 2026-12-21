@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-20T08:58:05.418Z",
+  "datasets": [
+    {
+      "file": "vocab-n5.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 674
+    },
+    {
+      "file": "vocab-n4.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 630
+    },
+    {
+      "file": "vocab-n3.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 1659
+    },
+    {
+      "file": "vocab-n2.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 1778
+    },
+    {
+      "file": "vocab-n1.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 3070
+    },
+    {
+      "file": "kanji-n5.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 84
+    },
+    {
+      "file": "kanji-n4.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 169
+    },
+    {
+      "file": "kanji-n3.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 387
+    },
+    {
+      "file": "kanji-n2.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 398
+    },
+    {
+      "file": "kanji-n1.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 1345
+    },
+    {
+      "file": "grammar-n5.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 81
+    },
+    {
+      "file": "grammar-n4.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 98
+    },
+    {
+      "file": "grammar-n3.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 101
+    },
+    {
+      "file": "grammar-n2.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 123
+    },
+    {
+      "file": "grammar-n1.json",
+      "version": "0.3.0",
+      "source": "OpenJLPT (JMdict, KANJIDIC2, Tatoeba, Waller JLPT lists)",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 123
+    },
+    {
+      "file": "dictionary.json",
+      "version": "3.6.2",
+      "source": "JMdict (common words, via jmdict-simplified)",
+      "license": "CC BY-SA 4.0 (EDRDG)",
+      "retrievedAt": "2026-12-20",
+      "entries": 22682
+    },
+    {
+      "file": "strokes.json",
+      "version": "r20260714",
+      "source": "KanjiVG",
+      "license": "CC BY-SA 3.0",
+      "retrievedAt": "2026-12-20",
+      "entries": 2383
+    }
+  ]
+}

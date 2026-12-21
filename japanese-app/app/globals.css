@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-paper: #f7f7f5;
+  --color-surface: #ffffff;
+  --color-ink: #1d2027;
+  --color-muted: #646b78;
+  --color-line: #dcdde2;
+  --color-accent: #2b3f6b;
+  --color-accent-ink: #ffffff;
+  --color-warn: #a3472f;
+  --font-sans: "Noto Sans JP", "Yu Gothic UI", "Hiragino Sans", "Meiryo",
+    system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.dark {
+  --color-paper: #14161b;
+  --color-surface: #1c1f26;
+  --color-ink: #e8e9ec;
+  --color-muted: #9aa1ae;
+  --color-line: #2c303a;
+  --color-accent: #9db0dc;
+  --color-accent-ink: #14161b;
+  --color-warn: #e0917a;
+}
+
+html, body { background: var(--color-paper); color: var(--color-ink); }
+body { font-family: var(--font-sans); line-height: 1.6; -webkit-tap-highlight-color: transparent; }
+
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+@keyframes stroke-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
